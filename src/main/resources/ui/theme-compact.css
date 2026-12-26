@@ -1,0 +1,32 @@
+/* Compact spacing & typography override (load after theme.css) */
+:root {
+    --space-xs: 2px;
+    --space-sm: 4px;
+    --space-md: 8px;
+    --space-lg: 10px;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+}
+
+.analyzer-root,
+.dialog-surface {
+    -fx-padding: var(--space-lg);
+    -fx-font-size: 12px;
+}
+
+.panel-card {
+    -fx-padding: var(--space-md);
+}
+
+.score-badge {
+    -fx-font-size: 15px;
+}
+
+.rule-row,
+.preset-chip {
+    -fx-padding: var(--space-xs) var(--space-sm);
+}
+
+.status-bar {
+    -fx-padding: var(--space-xs) var(--space-md);
+}

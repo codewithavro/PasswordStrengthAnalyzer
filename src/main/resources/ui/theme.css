@@ -1,0 +1,93 @@
+/* Base tokens & layout */
+:root {
+    --bg-app: #f6f7f9;
+    --bg-surface: #ffffff;
+    --bg-subtle: #eef1f5;
+    --text-primary: #111827;
+    --text-muted: #4b5563;
+    --border-subtle: #d1d5db;
+    --accent: #2563eb;
+
+    --tier-weak: #dc2626;
+    --tier-fair: #d97706;
+    --tier-good: #0284c7;
+    --tier-strong: #16a34a;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 12px;
+    --space-lg: 16px;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+}
+
+.analyzer-root {
+    -fx-background-color: var(--bg-app);
+    -fx-padding: var(--space-lg);
+    -fx-font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+}
+
+.panel-card {
+    -fx-background-color: var(--bg-surface);
+    -fx-border-color: var(--border-subtle);
+    -fx-border-radius: var(--radius-md);
+    -fx-background-radius: var(--radius-md);
+    -fx-padding: var(--space-md);
+}
+
+.score-badge {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: var(--text-primary);
+}
+
+.meter-bar .track {
+    -fx-background-color: var(--bg-subtle);
+    -fx-background-radius: var(--radius-sm);
+}
+
+.meter-weak .bar   { -fx-background-color: var(--tier-weak); }
+.meter-fair .bar   { -fx-background-color: var(--tier-fair); }
+.meter-good .bar   { -fx-background-color: var(--tier-good); }
+.meter-strong .bar { -fx-background-color: var(--tier-strong); }
+
+.rule-row {
+    -fx-padding: var(--space-xs) var(--space-sm);
+    -fx-background-radius: var(--radius-sm);
+}
+
+.rule-pass {
+    -fx-text-fill: var(--tier-strong);
+    -fx-background-color: rgba(22, 163, 74, 0.08);
+}
+
+.rule-fail {
+    -fx-text-fill: var(--tier-weak);
+    -fx-background-color: rgba(220, 38, 38, 0.08);
+}
+
+.feedback-list {
+    -fx-text-fill: var(--text-muted);
+}
+
+.status-bar {
+    -fx-background-color: var(--bg-subtle);
+    -fx-padding: var(--space-sm) var(--space-md);
+    -fx-border-color: var(--border-subtle);
+    -fx-border-width: 1 0 0 0;
+}
+
+.status-ok   { -fx-text-fill: var(--tier-strong); }
+.status-warn { -fx-text-fill: var(--tier-fair); }
+
+.preset-chip {
+    -fx-background-color: var(--bg-subtle);
+    -fx-text-fill: var(--text-primary);
+    -fx-background-radius: var(--radius-sm);
+    -fx-padding: var(--space-xs) var(--space-sm);
+}
+
+.dialog-surface {
+    -fx-background-color: var(--bg-surface);
+    -fx-padding: var(--space-lg);
+}
